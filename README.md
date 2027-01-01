@@ -1,6 +1,6 @@
 # Predikcia nájmu bytov v Juhomoravskom kraji
 
-Semestrálny projekt z predmetu ENC-SU (Strojové učenie). Z inzerátov zo Sreality, iDNES a Bezrealitky odhadujeme mesačný nájom bytu. Celý postup je v jednom notebooku: [src/notebooks/02_projekt.ipynb](src/notebooks/02_projekt.ipynb).
+Semestrálny projekt z predmetu ENC-SU (Strojové učenie). Z inzerátov zo Sreality, iDNES a Bezrealitky odhadujeme mesačný nájom bytu. Celý postup je v jednom notebooku: [src/notebooks/projekt.ipynb](src/notebooks/projekt.ipynb).
 
 ## Spustenie
 
@@ -26,8 +26,8 @@ Každý krok notebooku je jedna funkcia:
 | `compare_regressors`, `tune`, `evaluate`, `predict_rent` | [regression.py](src/enc_su/regression.py) | porovnanie, ladenie, test a použitie regresných modelov |
 | `compare_classifiers` | [classification.py](src/enc_su/classification.py) | lacný / bežný / drahý byt |
 
-Spoločné nastavenia sú v [config.py](src/enc_su/config.py), vzhľad grafov a tabuliek v [plots.py](src/enc_su/plots.py). Podrobný prieskum surových dát je v [01_nacitanie_a_prieskum.ipynb](src/notebooks/01_nacitanie_a_prieskum.ipynb).
+Spoločné nastavenia sú v [config.py](src/enc_su/config.py), vzhľad grafov a tabuliek v [plots.py](src/enc_su/plots.py).
 
 ## Dáta
 
-Priečinok `src/data` nie je v gite, má stovky MB. Výsledky v notebooku sú zo snímky databázy z 18. 11. 2026; po stiahnutí novších dát sa čísla zmenia a slovné závery v notebooku treba skontrolovať.
+Priečinok `src/data` nie je v gite, má stovky MB. Výsledky v notebooku sú zo snímky databázy z 1. 1. 2027; po stiahnutí novších dát sa čísla zmenia a slovné závery v notebooku treba skontrolovať.

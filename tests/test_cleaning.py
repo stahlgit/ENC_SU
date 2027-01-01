@@ -40,6 +40,13 @@ def test_hidden_missing_values_become_nan():
     assert cleaning.placeholders_to_nan(values).isna().tolist() == [True, True, True, False]
 
 
+def test_impossible_floor_becomes_nan():
+    details = dict.fromkeys(["condition", "building_type", "furnished", "elevator", "energy_class", "energy_certificate",
+                             "transport_m", "shop_m", "balcony", "terrace", "cellar", "parking"])
+    flats = frame(*(listing(floor=floor, **details) for floor in [-1, 28, 2315, None]))
+    np.testing.assert_equal(cleaning.unify_attributes(flats).floor.tolist(), [-1, 28, np.nan, np.nan])
+
+
 def test_invalid_listings_are_dropped():
     flats = frame(
         listing(listing_id="ok"),

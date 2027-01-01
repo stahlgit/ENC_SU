@@ -24,6 +24,9 @@ PORTAL_PRIORITY = {"sreality": 0, "bezrealitky": 1, "idnes": 2}
 
 NOTHING_NEARBY_M = 100_000  # Sreality uses this distance when there is nothing around
 
+# Tallest residential building in Brno has about 30 floors, higher number is a typing error (e.g. 2315).
+MAX_FLOOR = 40
+
 BEZREALITKY_CONDITION = {
     "VERY_GOOD": "Velmi dobrý",
     "NEW": "Novostavba",
@@ -107,6 +110,7 @@ def unify_attributes(flats: pd.DataFrame) -> pd.DataFrame:
         flats[column] = pd.to_numeric(flats[column]).where(lambda distance: distance < NOTHING_NEARBY_M)
     for column in ["floor", "balcony", "terrace", "cellar", "parking"]:
         flats[column] = flats[column].astype(float)
+    flats["floor"] = flats.floor.where(flats.floor <= MAX_FLOOR)
     return flats
 
 

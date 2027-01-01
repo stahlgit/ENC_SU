@@ -1,7 +1,7 @@
 """Prediction of flat rents in the South Moravian Region (semester project ENC-SU).
 
 Every step of the project is one function, called in this order from the notebook
-src/notebooks/02_projekt.ipynb.
+src/notebooks/projekt.ipynb.
 """
 
 from enc_su.classification import compare_classifiers
