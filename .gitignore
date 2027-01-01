@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.mypy_cache
+
+# Virtual environments
+.venv
+
+# Downloaded data (hundreds of MB, pulled from the server)
+src/data/
+docs/ 
+
+# Notebook checkpoints
+.ipynb_checkpoints/
